@@ -1,0 +1,147 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+body {
+    background-color: #C9EEEF;
+    color: #0F5959;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    gap: 10px;
+    position: relative;
+}
+
+.left-braket {
+    position: absolute;
+    top: 36%;
+    left: 35%;
+    font-size: 40px;
+    animation: animatebrakets 5s linear 0.5s infinite;
+    font-weight: 550;
+}
+
+.right-braket {
+    position: absolute;
+    top: 37%;
+    right: 32%;
+    font-size: 40px;
+    animation: animatebrakets 5s linear 0.5s infinite;
+    font-weight: 550;
+}
+
+.hello {
+    position: absolute;
+    left: 38%;
+    top: 38%;
+}
+
+.box {
+    position: absolute;
+    left: 47%;
+    top: 38%;
+    opacity: 0;
+}
+
+.box1 {
+    animation: animationOne 8s linear 0.2s alternate infinite;
+}
+
+.box2 {
+    animation: animationTwo 8s linear 0.2s alternate infinite;
+}
+
+.box3 {
+    animation: animationThree 8s linear 0.2s alternate infinite;
+}
+
+.box4 {
+    animation: animationFour 8s linear 0.2s alternate infinite;
+}
+
+@keyframes animatebrakets {
+    0% {
+        color: inherit;
+    }
+
+    50% {
+        color: aqua;
+    }
+
+    100% {
+        color: green;
+    }
+}
+
+@keyframes animationOne {
+    0% {
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+        transform: translateY(8px);
+    }
+
+    25% {
+        opacity: 0;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes animationTwo {
+    25% {
+        opacity: 0;
+    }
+
+    40% {
+        opacity: 1;
+        transform: translateY(8px);
+    }
+
+    50% {
+        opacity: 0;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes animationThree {
+    50% {
+        opacity: 0;
+    }
+
+    65% {
+        opacity: 1;
+        transform: translateY(8px);
+    }
+
+    75% {
+        opacity: 0;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes animationFour {
+    75% {
+        opacity: 0;
+    }
+
+    90% {
+        opacity: 1;
+        transform: translateY(8px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(0px);
+    }
+}
